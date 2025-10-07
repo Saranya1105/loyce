@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        body {
+            background-color: rgb(240, 166, 182);
+        }
+        .banner {
+            padding: -10px;
+        }
+        .banner a{
+            padding: 40px;
+            text-decoration: none;
+        }
+        .banner a:hover {
+            text-decoration: underline;
+        }
+        .head .banner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .banner button{
+            width: 110px;
+            height: 40px;
+            border-radius: 20px;
+            background-color: black;
+            cursor: pointer;
+            color: white;
+            margin-right: 15px;
+        }
+        .logo {
+            margin-left: 15px;
+            font-size: 30px;
+        }
+        .pic {
+            background-image: url(/resource/mountain1.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            height: 390px;
+            padding: -50px;
+            margin: -20px;
+            margin-top: -70px;
+        }
+        .pic h1 {
+            font-size: 100px;
+            margin-left: 60px;
+            text-shadow: 3px 3px 3px;
+        }
+        .pic button {
+            margin-left: 1000px;
+            background-color: transparent;
+            width: 250px;
+            height: 55px;
+            border-radius: 30px;
+            box-shadow: 5px 5px 5px;
+        }
+        .pic button:hover {
+            box-shadow: 0px 2px 15px black;
+            cursor: pointer;
+        }
+        .tools div{
+            float: left;
+            border: 1px solid;
+            padding: 30px;
+            margin: 20px;
+            margin-top: 60px;
+            height: 100px;
+            width: 100px;
+            margin-left: 150px;
+            box-shadow: 5px 5px 5px 5px rgb(107, 96, 96);
+            border: none;
+            text-align: center;
+        }
+        .tools div:hover{
+            transform: translateY(-10px);
+        }
+    </style>
+</head>
+<body>
+    <header class="head">
+        <div class="banner">
+            <h2 class="logo">LOYCE</h2>
+            <nav class="navbar">
+                <a href="#">HOME</a>
+                <a href="#">Features</a>
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+            </nav> 
+            <button>Sign Up</button>
+        </div>
+    </header>
+    <div class="pic">
+        <h1>Unlock Your Potential</h1>
+        <button>Get Started</button>
+    </div>
+    <section class="tools">
+        <div class="tool1">
+            <i class="fa-solid fa-gear" style="font-size: 35px;"></i>
+            <h4>Customizable tools</h4>
+        </div>
+        <div class="tool2">
+            <i class="fa-solid fa-lightbulb" style="font-size: 35px;"></i>
+            <h4>Innovative Ideas</h4>
+        </div>
+        <div class="tool3">
+            <i class="fa-solid fa-shield-halved" style="font-size: 35px;"></i>
+            <h4>Secure Platform</h4>
+        </div>
+        <div class="tool4">
+            <i class="fa-solid fa-message" style="font-size: 35px;"></i>
+            <h4>24/7 Support</h4>
+        </div>
+    </section>
+</body>
+</html>
